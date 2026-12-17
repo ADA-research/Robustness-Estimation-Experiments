@@ -1,55 +1,55 @@
 % Replaces the tabular of \label{tab:monotonicity} in main_springer.tex
-\begin{tabularx}{\textwidth}{Xlrr}
+\begin{tabularx}{\textwidth}{Xlrrr}
 \toprule
-attack & network & number images & step distance mean \\
+attack & network & evaluated images & images with violation & step distance mean \\
 \midrule
-\multicolumn{4}{c}{MNIST} \\
+\multicolumn{5}{c}{MNIST} \\
 \midrule
-AutoAttack & \texttt{mnist\_relu\_3\_50} & 1 & 1 \\
- & \texttt{mnist\_relu\_9\_100} & 0 & 0 \\
- & \texttt{mnist\_relu\_4\_1024} & 0 & 0 \\
- & \texttt{mnist$-$net\_256x2} & 0 & 0 \\
-PGD & \texttt{mnist\_relu\_3\_50} & 0 & 0 \\
- & \texttt{mnist\_relu\_9\_100} & 0 & 0 \\
- & \texttt{mnist\_relu\_4\_1024} & 0 & 0 \\
- & \texttt{mnist$-$net\_256x2} & 0 & 0 \\
-PGD\_random & \texttt{mnist\_relu\_3\_50} & 5 & 3 \\
- & \texttt{mnist\_relu\_9\_100} & 1 & 1 \\
- & \texttt{mnist\_relu\_4\_1024} & 6 & 11 \\
- & \texttt{mnist$-$net\_256x2} & 16 & 4 \\
-FGSM & \texttt{mnist\_relu\_3\_50} & 0 & 0 \\
- & \texttt{mnist\_relu\_9\_100} & 1 & 8 \\
- & \texttt{mnist\_relu\_4\_1024} & 0 & 0 \\
- & \texttt{mnist$-$net\_256x2} & 1 & 72 \\
+AutoAttack & \texttt{mnist\_relu\_3\_50} & 98 & 1 & 1 \\
+ & \texttt{mnist\_relu\_9\_100} & 97 & 0 & 0 \\
+ & \texttt{mnist\_relu\_4\_1024} & 98 & 0 & 0 \\
+ & \texttt{mnist$-$net\_256x2} & 100 & 0 & 0 \\
+PGD & \texttt{mnist\_relu\_3\_50} & 98 & 0 & 0 \\
+ & \texttt{mnist\_relu\_9\_100} & 97 & 0 & 0 \\
+ & \texttt{mnist\_relu\_4\_1024} & 98 & 0 & 0 \\
+ & \texttt{mnist$-$net\_256x2} & 100 & 0 & 0 \\
+PGD\_random & \texttt{mnist\_relu\_3\_50} & 98 & 5 & 3 \\
+ & \texttt{mnist\_relu\_9\_100} & 97 & 1 & 1 \\
+ & \texttt{mnist\_relu\_4\_1024} & 98 & 6 & 11 \\
+ & \texttt{mnist$-$net\_256x2} & 100 & 16 & 4 \\
+FGSM & \texttt{mnist\_relu\_3\_50} & 98 & 0 & 0 \\
+ & \texttt{mnist\_relu\_9\_100} & 97 & 1 & 8 \\
+ & \texttt{mnist\_relu\_4\_1024} & 98 & 0 & 0 \\
+ & \texttt{mnist$-$net\_256x2} & 100 & 1 & 72 \\
 \midrule
-\multicolumn{4}{c}{CIFAR-10} \\
+\multicolumn{5}{c}{CIFAR-10} \\
 \midrule
-AutoAttack & \texttt{conv\_big\_standard} & 0 & 0 \\
- & \texttt{cifar\_7\_1024} & 0 & 0 \\
- & \texttt{resnet\_4b\_standard} & 0 & 0 \\
-PGD & \texttt{conv\_big\_standard} & 0 & 0 \\
- & \texttt{cifar\_7\_1024} & 0 & 0 \\
- & \texttt{resnet\_4b\_standard} & 0 & 0 \\
-FGSM & \texttt{conv\_big\_standard} & 4 & 94 \\
- & \texttt{cifar\_7\_1024} & 0 & 0 \\
- & \texttt{resnet\_4b\_standard} & 2 & 78 \\
+AutoAttack & \texttt{conv\_big\_standard} & 20 & 0 & 0 \\
+ & \texttt{cifar\_7\_1024} & 20 & 0 & 0 \\
+ & \texttt{resnet\_4b\_standard} & 20 & 0 & 0 \\
+PGD & \texttt{conv\_big\_standard} & 20 & 0 & 0 \\
+ & \texttt{cifar\_7\_1024} & 20 & 0 & 0 \\
+ & \texttt{resnet\_4b\_standard} & 20 & 0 & 0 \\
+FGSM & \texttt{conv\_big\_standard} & 20 & 4 & 94 \\
+ & \texttt{cifar\_7\_1024} & 20 & 0 & 0 \\
+ & \texttt{resnet\_4b\_standard} & 20 & 2 & 78 \\
 \midrule
-\multicolumn{4}{c}{ImageNet} \\
+\multicolumn{5}{c}{ImageNet} \\
 \midrule
-AutoAttack & \texttt{eva} & 0 & 0 \\
- & \texttt{beitv2} & 3 & 6 \\
- & \texttt{openai\_2} & \multicolumn{2}{c}{not evaluated} \\
- & \texttt{laion\_2b} & 1 & 19 \\
- & \texttt{openai\_1} & 1 & 6 \\
-PGD & \texttt{eva} & 4 & 29 \\
- & \texttt{beitv2} & 10 & 14 \\
- & \texttt{openai\_2} & \multicolumn{2}{c}{not evaluated} \\
- & \texttt{laion\_2b} & 6 & 592 \\
- & \texttt{openai\_1} & 10 & 6 \\
-FGSM & \texttt{eva} & 1 & 2\,907 \\
- & \texttt{beitv2} & 0 & 0 \\
- & \texttt{openai\_2} & \multicolumn{2}{c}{not evaluated} \\
- & \texttt{laion\_2b} & 1 & 1\,625 \\
- & \texttt{openai\_1} & 1 & 24 \\
+AutoAttack & \texttt{eva} & 1 & 0 & 0 \\
+ & \texttt{beitv2} & 3 & 3 & 6 \\
+ & \texttt{openai\_2} & \multicolumn{3}{c}{not run} \\
+ & \texttt{laion\_2b} & 2 & 1 & 19 \\
+ & \texttt{openai\_1} & 4 & 1 & 6 \\
+PGD & \texttt{eva} & 5 & 4 & 29 \\
+ & \texttt{beitv2} & 15 & 10 & 14 \\
+ & \texttt{openai\_2} & \multicolumn{3}{c}{not run} \\
+ & \texttt{laion\_2b} & 7 & 6 & 592 \\
+ & \texttt{openai\_1} & 14 & 10 & 6 \\
+FGSM & \texttt{eva} & 20 & 1 & 2\,907 \\
+ & \texttt{beitv2} & 20 & 0 & 0 \\
+ & \texttt{openai\_2} & \multicolumn{3}{c}{not run} \\
+ & \texttt{laion\_2b} & 20 & 1 & 1\,625 \\
+ & \texttt{openai\_1} & 20 & 1 & 24 \\
 \bottomrule
 \end{tabularx}
